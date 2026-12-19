@@ -9,3 +9,6 @@ check:
 
 test:
     cargo test
+
+coverage:
+    cargo llvm-cov --workspace --all-features --text
