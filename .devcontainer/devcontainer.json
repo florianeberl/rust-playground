@@ -1,10 +1,7 @@
 {
-  "name": "Rust Travel Setup",
-  "image": "https://microsoft.com",
-  "features": {
-    "ghcr.io/devcontainers/features/common-utils:2": {}
-  },
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y mold clang && rustup component add clippy rustfmt",
+  "name": "Rust Development",
+  "image": "mcr.microsoft.com/devcontainers/rust:1-bookworm",
+  "postCreateCommand": "rustup component add clippy rustfmt",
   "customizations": {
     "vscode": {
       "extensions": [
